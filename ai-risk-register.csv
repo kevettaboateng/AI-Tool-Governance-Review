@@ -1,0 +1,11 @@
+ID,AI System,Risk,Category,Inherent Rating,Key Controls,Residual Rating,Owner,Review Date,Status
+AIR-001,Quillstack Assist,Secrets or customer data pasted into prompts,Data protection,High,Usage standard; secret scanning; pre-commit hooks; zero retention; training,Medium,Cyber GRC,90 days post go-live,Open
+AIR-002,Quillstack Assist,Vendor trains models on proprietary code,Third-party / IP,High,Enterprise tier only; no-training contract clause; personal accounts blocked,Low,Legal,Annual,Open
+AIR-003,Quillstack Assist,Insecure or faulty AI-generated code reaches production,Secure development,High,Peer review; SAST; dependency scanning; no AI exemptions,Medium,Engineering,90 days post go-live,Open
+AIR-004,Quillstack Assist,Prompt injection via code comments or external content,Adversarial,Medium,Agent mode disabled; human review; awareness training,Low,Security Engineering,90 days post go-live,Open
+AIR-005,Quillstack Assist,Excessive agency in agent mode,Autonomy,High,Agent mode disabled in phase 1; sandbox-only if later enabled,Low,Platform Engineering,Before phase 3,Open
+AIR-006,Quillstack Assist,Hallucinated or malicious package suggestions,Supply chain,Medium,Approved package registry; dependency scanning,Low,Platform Engineering,Annual,Open
+AIR-007,Quillstack Assist,Licensing and IP issues in suggestions,Legal / IP,Medium,Duplicate-code filter; vendor IP indemnity; licence scanning,Low,Legal,Annual,Open
+AIR-008,All AI tools,Shadow AI use of unapproved tools,Governance,High,Approved tool offered; domain blocking; communications,Medium,IT / Security,Quarterly,Open
+AIR-009,Quillstack Assist,Over-reliance on AI output in critical code,Human oversight,Medium,Training; PR disclosure for critical paths; reviewer checks,Medium,Engineering,90 days post go-live,Open
+AIR-010,Quillstack Assist,Vendor outage or unannounced model change,Resilience,Low,Not on critical path; vendor change notifications,Low,Platform Engineering,Annual,Accepted
