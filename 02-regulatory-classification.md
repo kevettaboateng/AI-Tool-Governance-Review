@@ -10,7 +10,7 @@ Harbourview serves EU customers and partners, so the EU AI Act is in scope for A
 | Is it **high-risk** (Annex III uses such as creditworthiness checks, recruitment or access to essential services)? | **No.** It's used for internal software development, not decisions about people |
 | Does it fall under the **transparency obligations** (e.g. a chatbot that talks to the public)? | No. Users are internal engineers who know they're using AI |
 | Is the underlying model a **general-purpose AI (GPAI) model**? | Yes. GPAI obligations fall on the **model provider**, not on Harbourview |
-| **Classification** | **Minimal or limited risk**, so no high-risk deployer obligations |
+| **Classification** | **Minimal or limited risk (provisional).** This depends on the tool's intended purpose, its features and how it's actually used. It is reviewed at every reassessment trigger and isn't treated as settled |
 
 **Obligations that still apply to Harbourview:**
 - **AI literacy:** staff using AI systems need enough training to use them responsibly. This is covered by the mandatory training in the usage standard.
