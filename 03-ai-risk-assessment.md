@@ -2,6 +2,7 @@
 
 Each risk is rated **inherent** (before controls) and **residual** (after the controls in file 04).
 Scale: Likelihood × Impact, each rated 1–3. Ratings: 1–2 Low, 3–4 Medium, 6–9 High.
+> **Note on residual ratings:** residual ratings are **projected**. They assume the controls in file 04 are implemented and operate effectively. They become confirmed only once the control testing in file 04 (Part D) has been done during the pilot.
 
 | # | Risk | Description | Inherent | Key controls | Residual |
 |---|---|---|---|---|---|
