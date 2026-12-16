@@ -11,7 +11,7 @@
 
 Quillstack Assist can be rolled out to engineers in phases. The productivity benefit is real. The main risks are code or secrets leaving Harbourview, insecure suggestions reaching production, and engineers using unapproved tools instead. All three can be controlled with the vendor's enterprise settings, our existing secure-development pipeline and a clear usage standard.
 
-**Residual risk: Medium**, which is within appetite for an internal tool with a human reviewing all output.
+**Projected residual risk: Medium**, to be confirmed through pilot control testing, which is within appetite for an internal tool with a human reviewing all output.
 
 ## Why not reject?
 Engineers already know these tools exist. If no approved option is available, some will use personal accounts that have **no retention controls, no logging and default training on our code**. Rejecting the tool would likely **increase** risk.
